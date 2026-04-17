@@ -1,0 +1,74 @@
+.container {
+  background: linear-gradient(to right,darkblue,plum);
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 20px;
+  font-family: Arial,sans-serif;
+}
+
+.form-section, .list-section {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: Arial,sans-serif;
+  font-size: 14px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.error {
+  color: red;
+  margin: 10px 0;
+}
+
+.feedback-card {
+  background: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border-left: 3px solid #007bff;
+  list-style: none;
+}
+
+ul {
+  padding: 0;
+}
+
+/* Mobile responsive */
+@media (max-width: 640px) {
+  .container {
+    margin: 10px;
+    padding: 10px;
+  }
+}
